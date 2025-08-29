@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop Amigo Fiel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <h1>🐾 PetShop Amigo Fiel</h1>
+        <button class="menu-toggle" aria-label="Abrir menu"
+            onclick="document.querySelector('.cabecalho nav').classList.toggle('ativo')">☰</button>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="agendar">
+            <div class="texto-principal">
+                <h2>O melhor cuidado para o seu melhor amigo</h2>
+                <p>No <strong>PetShop Amigo Fiel</strong>, seu pet recebe carinho, atenção e cuidados de qualidade.
+                    Banho, tosa, rações premium, brinquedos e muito mais para garantir a felicidade e saúde do seu
+                    amigo!<br>Obs: Aqui é bom pra cachorro!</p>
+                <button type="button" onclick="alert('Agendamento realizado com sucesso!')">Agendar Agora</button>
+            </div>
+            <img id="imagem-inicial" src="https://img.freepik.com/premium-photo/samoyed-dog_416902-3562.jpg"
+                alt="Cão da raça Samoieda sorrindo">
+        </section>
+
+        <section id="servicos">
+            <h2>Serviços</h2>
+            <div class="grid">
+                <article class="card">
+                    <figure class="thumb">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.uYQiZMErO9PZfx731WuNKwHaE7?w=626&h=417&rs=1&pid=ImgDetMain&o=7&rm=3"
+                            alt="Banho Premium para cães">
+                    </figure>
+                    <h3>Banho Premium</h3>
+                    <p>Banho relaxante com shampoos hipoalergênicos e máscaras hidratantes importadas. Pele protegida,
+                        pelagem macia e perfume duradouro.</p>
+                </article>
+                <article class="card">
+                    <figure class="thumb">
+                        <img src="https://th.bing.com/th/id/R.51b3ddd919e5610af2a651d6e9c1759e?rik=ba8%2fC7mvdrvZ%2bA&pid=ImgRaw&r=0"
+                            alt="Hidratação Profunda para cães">
+                    </figure>
+                    <h3>Hidratação Profunda</h3>
+                    <p>Tratamento com óleos naturais e queratina para recuperar o brilho e reduzir o frizz. Resultado
+                        visível já na primeira sessão.</p>
+                </article>
+                <article class="card">
+                    <figure class="thumb">
+                        <img src="https://th.bing.com/th/id/OIP.ymGwtoZrZs8UcwtCiKUyKQHaEH?w=325&h=181&c=7&r=0&o=5&dpr=1.3&pid=1.7"
+                            alt="Limpeza de ouvidos e corte de unhas para cães">
+                    </figure>
+                    <h3>Limpeza de Ouvidos e Corte de Unhas</h3>
+                    <p>Limpeza delicada dos ouvidos e corte seguro das unhas com lixas suaves. Conforto e prevenção de
+                        inflamações.</p>
+                </article>
+                <article class="card">
+                    <figure class="thumb">
+                        <img src="https://th.bing.com/th/id/OIP.NfABUZQBb0dFjENwFpW6xgHaFB?w=264&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                            alt="Alimentação Premium para cães">
+                    </figure>
+                    <h3>Alimentação Premium</h3>
+                    <p>Fórmulas com proteínas nobres, prebióticos e ômegas. Energia e saúde para todas as fases.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="produtos">
+            <h2>Produtos</h2>
+            <div class="grid">
+                <article class="card">
+                    <figure class="thumb">
+                        <img src="https://th.bing.com/th/id/OIP.Y01sgJNXf4vYq0qDOSvXTwHaE7?w=287&h=192&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                            alt="Ração Premium para cães">
+                    </figure>
+                    <h3>Ração Premium</h3>
+                    <p>Fórmulas com proteínas nobres, prebióticos e ômegas. Energia e saúde para todas as fases.</p>
+                    <span class="preco">R$ 129,90</span>
+                </article>
+                <article class="card">
+                    <figure class="thumb">
+                        <img src="https://th.bing.com/th/id/OIP.wDwHSHoTNc5RJS6sJ5EJUgHaFj?w=249&h=187&c=7&r=0&o=5&dpr=1.3&pid=1.7"
+                            alt="Brinquedos Interativos para cães">
+                    </figure>
+                    <h3>Brinquedos Interativos</h3>
+                    <p>Estimulação mental e física com brinquedos resistentes e seguros.</p>
+                    <span class="preco">R$ 39,90</span>
+                </article>
+                <article class="card">
+                    <figure class="thumb">
+                        <img src="https://th.bing.com/th/id/OIP.iViK3W7gtaK7TKqCA0QNLQHaHa?w=186&h=186&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                            alt="Camas">
+                    </figure>
+                    <h3>Camas</h3>
+                    <p>Espumas macias e tecidos respiráveis para um sono tranquilo.</p>
+                    <span class="preco">R$ 199,90</span>
+                </article>
+                <article class="card">
+                    <figure class="thumb">
+                        <img src="data:image/webp;base64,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"
+                            alt="Shampoos e Cosméticos para cães">
+                    </figure>
+                    <h3>Shampoos e Cosméticos</h3>
+                    <p>Fórmulas suaves, pH balanceado e fragrâncias agradáveis.</p>
+                    <span class="preco">R$ 54,90</span>
+                </article>
+                <article class="card">
+                    <figure class="thumb">
+                        <img src="https://th.bing.com/th/id/OIP._o17VMpz2mj_a0XxZUE4lQHaE8?w=288&h=193&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                            alt="Acessórios para cães">
+                    </figure>
+                    <h3>Acessórios</h3>
+                    <p>Guias, coleiras, comedouros e muito mais com ótimo custo-benefício.</p>
+                    <span class="preco">R$ 79,90</span>
+                </article>
+            </div>
+        </section>
+
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>📞 Telefone</h3>
+                    <p>(11) 98765-4321</p>
+                </article>
+                <article class="card">
+                    <h3>📍 Endereço</h3>
+                    <p>Rua das Patinhas, 123 - São Paulo/SP</p>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

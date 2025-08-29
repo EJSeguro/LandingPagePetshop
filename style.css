@@ -1,0 +1,211 @@
+:root {
+  --cor-principal: #005f99;
+  --cor-secundaria: #ffd43b;
+  --cor-fundo: #f4f9fc;
+  --cor-texto: #333;
+  --cor-branca: #fff;
+  --cor-hover: #004b78;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-weight: bold;
+}
+
+h2 {
+  color: var(--cor-principal);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.cabecalho {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  background-color: var(--cor-principal);
+  color: var(--cor-branca);
+  padding: 1rem;
+  position: relative;
+}
+
+.cabecalho h1 {
+  font-size: 1.5rem;
+}
+
+.cabecalho nav {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 1rem;
+  justify-content: end;
+}
+
+.cabecalho nav a {
+  text-decoration: none;
+  color: var(--cor-branca);
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cabecalho nav a:hover {
+  color: var(--cor-secundaria);
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: var(--cor-branca);
+}
+
+.agendar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 2rem;
+  gap: 2rem;
+  align-items: center;
+}
+
+.texto-principal h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.texto-principal p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.texto-principal button {
+  background-color: var(--cor-secundaria);
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.texto-principal button:hover {
+  background-color: #e6b800;
+}
+
+.agendar img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+section {
+  padding: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: var(--cor-branca);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.card:hover {
+  border-color: var(--cor-principal);
+  transform: translateY(-5px);
+}
+
+.thumb {
+  width: 100%;
+  height: 180px;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.8rem;
+  background: var(--cor-branca);
+}
+
+.thumb svg {
+  width: 100%;
+  height: 100%;
+}
+
+.card h3 {
+  color: var(--cor-principal);
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.thumb img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.preco {
+  color: var(--cor-secundaria);
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+
+@media (max-width: 768px) {
+  .cabecalho {
+    grid-template-columns: 1fr auto;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .cabecalho nav {
+    display: none;
+    grid-auto-flow: row;
+    background-color: var(--cor-principal);
+    padding: 1rem;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+  }
+
+  .cabecalho nav.ativo {
+    display: grid;
+  }
+
+  .agendar {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
